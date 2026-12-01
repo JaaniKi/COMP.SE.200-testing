@@ -48,14 +48,14 @@ Every push and pull request runs the GitHub Actions workflow (`.github/workflows
 
 | Source file | Planned test cases | Implemented | Passing | Related issues |
 |---|---|---|---|---|
-| add.js | | | | |
-| ceil.js | | | | |
+| add.js |3|37 (3 plan, 34 AI)|30|#6|
+| ceil.js |-|8|8|-|
+| reduce.js |-|10|10|-|
+| filter.js |-|12|8|#3|
+| chunk.js |-|10|4|#4, #5|
 | toNumber.js | | | | |
-| reduce.js | | | | |
 | defaultTo.js | | | | |
 | toString.js | | | | |
-| filter.js | | | | |
-| chunk.js | | | | |
 | isEmpty.js | | | | |
 | upperFirst.js | | | | |
 
