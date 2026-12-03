@@ -52,7 +52,7 @@ Every push and pull request runs the GitHub Actions workflow (`.github/workflows
 | ceil.js |-|8|8|-|
 | reduce.js |-|10|10|-|
 | filter.js |-|12|8|#3|
-| chunk.js |-|10|4|#4, #5|
+| chunk.js |-|13|7|#4, #5|
 | toNumber.js | | | | |
 | defaultTo.js | | | | |
 | toString.js | | | | |
