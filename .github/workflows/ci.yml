@@ -11,6 +11,7 @@ jobs:
       - run: npm ci
       - run: npm run coverage
       - uses: coverallsapp/github-action@v2
+        if: always()
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path-to-lcov: coverage/lcov.info
