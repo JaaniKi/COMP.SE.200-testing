@@ -53,10 +53,10 @@ Every push and pull request runs the GitHub Actions workflow (`.github/workflows
 | reduce.js |-|10|10|-|
 | filter.js |-|12|8|#3|
 | chunk.js |-|13|7|#4, #5|
-| toNumber.js | | | | |
-| defaultTo.js | | | | |
-| toString.js | | | | |
-| isEmpty.js | | | | |
-| upperFirst.js | | | | |
+| toNumber.js |-|7|7|-|
+| defaultTo.js |-|6|6|-|
+| toString.js |4|11 (4 plan, 7 AI)|8|#12|
+| isEmpty.js |-|9|9|-|
+| upperFirst.js |-|8|8|-|
 
 A failing test means a defect was found. Failing tests are not removed. Each one is documented in a GitHub issue that is linked in the table.
